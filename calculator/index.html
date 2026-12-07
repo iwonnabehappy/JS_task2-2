@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Калькулятор</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      gap: 30px;
+      padding: 20px;
+    }
+    .calculator {
+      width: 220px;
+      border: 1px solid #ccc;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    #display {
+      width: 100%;
+      box-sizing: border-box;
+      font-size: 18px;
+      padding: 8px;
+      margin-bottom: 10px;
+      text-align: right;
+    }
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+    button {
+      padding: 12px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .history-box {
+      min-width: 200px;
+      border: 1px solid #ccc;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    .history-box h3 {
+      margin-top: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="calculator">
+    <input type="text" id="display" placeholder="0">
+
+    <div class="buttons">
+      <button class="btn" data-val="7">7</button>
+      <button class="btn" data-val="8">8</button>
+      <button class="btn" data-val="9">9</button>
+      <button class="btn" data-val="/">/</button>
+
+      <button class="btn" data-val="4">4</button>
+      <button class="btn" data-val="5">5</button>
+      <button class="btn" data-val="6">6</button>
+      <button class="btn" data-val="*">*</button>
+
+      <button class="btn" data-val="1">1</button>
+      <button class="btn" data-val="2">2</button>
+      <button class="btn" data-val="3">3</button>
+      <button class="btn" data-val="-">-</button>
+
+      <button id="clear">C</button>
+      <button class="btn" data-val="0">0</button>
+      <button id="equals">=</button>
+      <button class="btn" data-val="+">+</button>
+    </div>
+  </div>
+
+  <div class="history-box">
+    <h3>История действий</h3>
+    <div id="history"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
